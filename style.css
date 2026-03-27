@@ -1,0 +1,98 @@
+body{
+    background-image: url(background.png);
+    text-align: center;
+    margin: 500px;
+    padding: 500px;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    font-style: italic;
+    color: #ffffff;
+    background-size: cover;
+    display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  height: 100vh;           /* full screen height */
+  margin: 0;
+}
+#forget{
+    background-color: transparent;
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+    color: aqua;
+}
+#forget:hover{
+    color: #442f16;
+    transition: 0.5s;
+}
+
+.form{
+    background-color:transparent  ;
+    
+    padding: 20px;
+    border-radius: 25px;
+    text-align: center ;
+    height: auto;
+    width: 300px;
+}
+.form:hover{
+    background-color: #137070;
+    transition: 0.5s;
+}
+.menu{
+    padding: 20px;
+    display: flex;
+    border-radius: 5px;
+    text-align: center ;
+    width: 300px;
+    justify-content: flex-end;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 10px  ;
+}
+.menu:hover{
+    transition: 0.5s;
+}
+.menu a{
+    text-decoration: none;
+    color: rgb(231, 111, 111);
+    font-size: 15px;
+    background-color: turquoise;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: right;
+    justify-content: center ;
+
+}
+.menu a:hover{
+    color: #2645e0;
+    transition: 0.5s;
+}
+input{
+    background-color: #c8fafa;
+    border-radius: 10%;
+    padding: 10px;
+    margin: 10px;
+    border: none;   
+    height: 5px;
+
+}
+input:hover{
+    background-color: #ffffff;
+    transition: 0.5s;
+}
+button{
+    background-color: #0b1212;
+    border-radius: 10%;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border: none;   
+    height: 30px;
+}
+button:hover{
+    background-color: #5b997a;
+    transition: 0.5s;
+}
